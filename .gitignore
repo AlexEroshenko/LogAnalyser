@@ -1,0 +1,9 @@
+*.pro.user*
+*.o
+Makefile*
+moc_*
+ui_*.h
+qrc_*.cpp
+.qmake.stash
+build*/
+
